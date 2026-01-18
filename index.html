@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ibrohim Abduqodirov - Frontend Dasturchi</title>
+    <meta name="description" content="Zamonaviy veb texnologiyalar bo'yicha mutaxassis Frontend Dasturchi. HTML, CSS, JavaScript, React va boshqa texnologiyalar bilan professional veb ilovalar yarataman.">
+    <meta name="keywords" content="frontend dasturchi, web developer, HTML, CSS, JavaScript, React, portfolio, Ibrohim Abduqodirov">
+    <meta name="author" content="Ibrohim Abduqodirov">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ibrohim-portfolio.vercel.app/">
+    <meta property="og:title" content="Ibrohim Abduqodirov - Frontend Dasturchi">
+    <meta property="og:description" content="Zamonaviy veb texnologiyalar bo'yicha mutaxassis Frontend Dasturchi">
+    <meta property="og:image" content="/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://ibrohim-portfolio.vercel.app/">
+    <meta property="twitter:title" content="Ibrohim Abduqodirov - Frontend Dasturchi">
+    <meta property="twitter:description" content="Zamonaviy veb texnologiyalar bo'yicha mutaxassis Frontend Dasturchi">
+    <meta property="twitter:image" content="/og-image.jpg">
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#2563eb">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/vite.svg">
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_MEASUREMENT_ID');
+    </script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader">
+            <div class="loader-text">IA</div>
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="#home">IA</a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Bosh sahifa</a></li>
+                    <li><a href="#projects">Loyihalar</a></li>
+                    <li><a href="#about">Men haqimda</a></li>
+                    <li><a href="#contact">Aloqa</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Ibrohim Abduqodirov</h1>
+                    <h2>Frontend Dasturchi</h2>
+                    <p>Men zamonaviy, moslashuvchan veb ilovalarni toza kod va tafsilotlarga e'tibor bilan yarataman. Foydalanuvchi tajribasi va ishlash samaradorligini optimallashtirish sohasida ishtiyoqman.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Loyihalar</h2>
+                <div id="projects-grid" class="projects-grid">
+                    <!-- Projects will be dynamically loaded here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">Men haqimda</h2>
+                <div class="about-content">
+                    <p>Men moslashuvchan, foydalanuvchilarga qulay veb ilovalarni yaratish tajribasiga ega bo'lgan ishtiyoqli frontend dasturchiman. Murakkab muammolarni hal qilish va g'oyalarni toza, samarali kod orqali haqiqatga aylantirish menga yoqadi.</p>
+                    
+                    <div class="skills">
+                        <h3>Ko'nikmalar</h3>
+                        <div class="skills-list">
+                            <span class="skill">HTML</span>
+                            <span class="skill">CSS</span>
+                            <span class="skill">JavaScript</span>
+                            <span class="skill">React</span>
+                            <span class="skill">Git</span>
+                            <span class="skill">Moslashuvchan Dizayn</span>
+                            <span class="skill">Ishlash Optimallashtirish</span>
+                            <span class="skill">Brauzerlar Mosligi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Aloqa</h2>
+                <div class="contact-links">
+                    <a href="mailto:ibrohim.abduqodirov@example.com" class="contact-link">
+                        <span class="contact-icon">✉</span>
+                        Email
+                    </a>
+                    <a href="https://t.me/mihorbI" target="_blank" class="contact-link">
+                        <span class="contact-icon">📱</span>
+                        Telegram
+                    </a>
+                    <a href="https://github.com/ibrohimabduqodirov" target="_blank" class="contact-link">
+                        <span class="contact-icon">🔗</span>
+                        GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Ibrohim Abduqodirov. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
